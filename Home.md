@@ -35,6 +35,11 @@ ref: https://hackmd.io/DWNGXRTJS9eQQ35lzJutwQ?both
 - forward_edits = [(11, 11 , ['_pad_', '_pad_'])]
 - reverse_edits = [(11, 13, [])]
 
+### Step_5: token2int
+- label = [0, 0, 0, 0, 1, 1, 0, 2, 3, 3, 0]
+- utt = ['_sos_', '我', '想要'. '喝', '_3float1_', '元', '的', '珍奶', '_2int_', 杯', '_eos_']
+- forward_edits = [(0, 1, [0]), (1, 2, [1]), (2, 3, [2]), (3, 4, [3]), (4, 5, [4]), ...]
+- reverse_edits = [(0, 1, ['_sos_']), (1, 2, ['我']), (2, 3, ['想要']), ...]
 
 ### Output
 - label = [0, 0, 0, 0, 1, 1, 0, 2, 3, 3, 0, 0, 0]
